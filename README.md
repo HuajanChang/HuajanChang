@@ -1,16 +1,20 @@
-## Hi there 👋
+Hua Jan Chang
 
-<!--
-**HuajanChang/HuajanChang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer based in Germany. I spent over 7 years building and maintaining core life insurance systems (GraphTalk, Informix 4GL) in Taiwan, and I am now looking for roles using other programming languages.
 
-Here are some ideas to get you started:
+Current Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Building a simple German learning website to practice modern backend and web workflows
+• Backend API built with Python and FastAPI, deployed on Railway
+• Frontend webpage hosted on GitHub (in progress)
+
+Background
+
+• Experience: Core insurance systems, SQL, batch processing, API integrations, IFRS-17 & AML workflows
+• Education: M.S. in Mathematics (probability and statistical inference)
+• Languages: English (working language), German (B1, currently studying B2)
+
+Links
+
+• LinkedIn: https://www.linkedin.com/in/hua-jan-chang/
+• Email: ncu65121@gmail.com
